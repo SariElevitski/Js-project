@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="img/png" href="../pictures/logo.png" />
+    <title>פרטי מוצר</title>
+    <link rel="stylesheet" href="../css/prudocts.css" />
+    <link rel="stylesheet" href="../css/productDitails.css">
+    <link rel="stylesheet" href="../css/all.css" />
+
+
+
+<meta name="NetsparkQuiltingResult" total-length="4310" removed="0" rules-found="w9781,w9806,w9818,w9819,w21533,w21535,w33645,w2676,w3056,w22645,w2994" />
+</head>
+    <nav class="custom-nav">
+      <div class="custom-wrapper">
+        <div class="custom-logo"><a href="../html/index.html"><img  src="../pictures/logo.png" width="60px"></a></div>
+            <div id="name"></div>
+        <ul class="custom-nav-links">
+          <li><a href="../html/basket.html">סל</a></li>
+    
+          <li class="custom-dropdown">
+            <a href="../html/allProducts.html" class="custom-desktop-item" onclick="sessionStorage.setItem('choose','מוצרים')">מוצרים</a>
+            <ul class="custom-drop-menu">
+              <li><a href="../html/allProducts.html" onclick="sessionStorage.setItem('choose','עציצים')">עציצים</a></li>
+              <li><a href="../html/allProducts.html" onclick="sessionStorage.setItem('choose','זרים קלאסיים')">זרים קלאסיים</a></li>
+              <li><a href="../html/allProducts.html" onclick="sessionStorage.setItem('choose','מארזי פינוק')">מארזי פינוק</a></li>
+            </ul>
+          </li>
+          <li><a href="../html/index.html">דף הבית</a></li>
+    
+          <li><a href="../html/logIn.html">כניסה</a></li>
+          <li><a href="../html/logUp.html">הרשמה</a></li>
+        </ul>
+      </div>
+    </nav>
+<body onload="createOne()">
+  <button id="back" onclick="window.history.back()">לעמוד הקודם →</button>
+
+<div id="popup1" class="overlay" style="display: none;">
+	<div class="popup">
+		<h2>המוצר נוסף בהצלחה✅</h2>
+
+	</div>
+</div>
+    <footer class="site-footer">
+      <div class="footer-wrapper">
+        <div class="footer-section">
+          <h4>יצירת קשר</h4>
+          <ul>
+            <li><p>טלפון: 03-1234567</p></li>
+            <li><p>אימייל: info@flowersOfLove.co.il</p></li>
+            <li><p>כתובת: הארזים 12, תל אביב</p></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Flowers of love</h4>
+          <ul>
+            <li>
+              <a
+                href="../html/allProducts.html"
+                onclick="sessionStorage.setItem('choose','עציצים')"
+                >עציצים</a
+              >
+            </li>
+            <li>
+              <a
+                href="../html/allProducts.html"
+                onclick="sessionStorage.setItem('choose','זרים קלאסיים')"
+                >זרים קלאסיים</a
+              >
+            </li>
+            <li>
+              <a
+                href="../html/allProducts.html"
+                onclick="sessionStorage.setItem('choose','מארזי פינוק')"
+                >מארזי פינוק</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>עקבו אחרינו</h4>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/?locale=he_IL" target="_blank" class="social-link">
+              <img src="../pictures/facebook.png" alt="Facebook" />
+              <span>Facebook</span>
+            </a>
+            <a href="https://www.instagram.com" target="_blank" class="social-link">
+              <img src="../pictures/instegram.png" target="_blank" alt="Instagram" />
+              <span>Instagram</span>
+            </a>
+               <a href="https://www.whatsapp.com/" target="_blank" class="social-link">
+              <img src="../pictures/WhatsApp.png" alt="WhatsApp" />
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; .2025 כל הזכויות שמורות.Flowers of love</p>
+      </div>
+    </footer>
+     <script src="../js/productDitails.js"></script>
+<script src="../js/building.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="img/png" href="../pictures/logo.png" />
+    <title>כניסה לאתר</title>
+    <link rel="stylesheet" href="../css/log.css">
+    <link rel="stylesheet" href="../css/all.css" />
+
+<meta name="NetsparkQuiltingResult" total-length="1454" removed="0" rules-found="w9781,w9806,w9818,w9819,w20524,w2676,w3056,w4844" />
+</head>
+<body>
+<button id="back" onclick="window.history.back()">עמוד קודם</button>
+    <div class="wrapper fadeInDown">
+        <div id="formContent">
+          <h2 class="active"> Sign In </h2>
+          <div class="fadeIn first">
+          </div>
+          <form onsubmit="getName()" id="loginForm">
+            <input  id="login" class="fadeIn second" name="mail" placeholder="מייל" type="email" pattern="[A-Za-z\d@.]*" required>
+            <input type="password" id="password" class="fadeIn third" name="password" placeholder="סיסמא" 
+                   pattern="^\d{6}$" title="הסיסמא חייבת להיות בדיוק 6 ספרות" required>
+            
+            <input type="submit" value="כניסה" class="fadeIn fourth">
+        </form>
+          <div id="formFooter">
+            <a class="underlineHover" href="#">Forgot Password?</a>
+          </div>
+      
+        </div>
+      </div>
+<button id="back" onclick="window.history.back()">לעמוד הקודם →</button>
+      <script src="../js/log.js"></script>
+</body>
+</html>

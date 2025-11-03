@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" type="img/png" href="../pictures/logo.png" />
+    <title>סל המוצרים</title>
+    <link rel="stylesheet" href="../css/basket.css" />
+    <link rel="stylesheet" href="../css/all.css" />
+  
+<meta name="NetsparkQuiltingResult" total-length="2186" removed="0" rules-found="w9781,w9806,w9818,w9819,w2676,w21535,w33645,w3056,w23108,w33718" />
+</head>
+  <body onload="createTable()">
+   <nav class="custom-nav">
+      <div class="custom-wrapper">
+        <div class="custom-logo"><a href="../html/index.html"><img  src="../pictures/logo.png" width="60px"></a></div>
+    <div id="name"></div>
+        <ul class="custom-nav-links">
+          <li><a href="../html/basket.html">סל</a></li>
+    
+          <li class="custom-dropdown">
+            <a href="../html/allProducts.html" class="custom-desktop-item" onclick="sessionStorage.setItem('choose','מוצרים')">מוצרים</a>
+            <ul class="custom-drop-menu">
+              <li><a href="../html/allProducts.html" onclick="sessionStorage.setItem('choose','עציצים')">עציצים</a></li>
+              <li><a href="../html/allProducts.html" onclick="sessionStorage.setItem('choose','זרים קלאסיים')">זרים קלאסיים</a></li>
+              <li><a href="../html/allProducts.html" onclick="sessionStorage.setItem('choose','מארזי פינוק')">מארזי פינוק</a></li>
+            </ul>
+          </li>
+          <li><a href="../html/index.html">דף הבית</a></li>
+    
+          <li><a href="../html/logIn.html">כניסה</a></li>
+          <li><a href="../html/logUp.html">הרשמה</a></li>
+        </ul>
+      </div>
+    </nav>
+   
+<button id="back" onclick="window.history.back()">לעמוד הקודם →</button>
+
+    <table cellpadding="0" cellspacing="0" border="0" id="t">
+      <thead>
+        <tr>
+          <th>שם</th>
+          <th>מחיר</th>
+          <th>תמונה</th>
+          <th>כמות</th>
+          <th>הסר</th>
+        </tr>
+      </thead>
+    </table>
+    <button id="price" onclick="pay()">לתשלום</button>
+    <script src="../js/basket.js"></script>
+
+  </body>
+</html>
